@@ -1,0 +1,19 @@
+{
+  "name": "pulse-imessage-agent",
+  "version": "1.0.0",
+  "description": "Your daily accountability partner that lives in iMessage. Text it, it remembers everything.",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch run src/index.ts"
+  },
+  "dependencies": {
+    "@photon-ai/imessage-kit": "latest",
+    "openai": "latest"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.3.0"
+  }
+}
